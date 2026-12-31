@@ -43,3 +43,5 @@ footer a:hover{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play-button{transition:none}}
 
 .brand,.brand-mark,.shelf-header h1,.game-info h2,.cover-caption{font-family:'Bricolage Grotesque','Host Grotesk',sans-serif;font-weight:800}
+
+.brand-mark{width:38px;height:38px;display:block;background:none;padding:0;flex:none;object-fit:contain}@media(max-width:480px){.brand-mark{width:34px;height:34px}}
