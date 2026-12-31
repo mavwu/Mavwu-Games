@@ -45,3 +45,6 @@ footer a:hover{text-decoration:underline}
 .brand,.brand-mark,.shelf-header h1,.game-info h2,.cover-caption{font-family:'Bricolage Grotesque','Host Grotesk',sans-serif;font-weight:800}
 
 .brand-mark{width:38px;height:38px;display:block;background:none;padding:0;flex:none;object-fit:contain}@media(max-width:480px){.brand-mark{width:34px;height:34px}}
+
+/* Game artwork carries the colour; keep the surrounding arcade understated. */
+.art{background:#0c0714}#cover{object-fit:contain}.game-info{background:linear-gradient(150deg,#221b2b 0%,var(--panel) 62%)}.modes>div:first-child dt{color:#ff80b7}.modes>div:nth-child(2) dt{color:#bda3ff}
