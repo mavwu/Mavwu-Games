@@ -16,13 +16,17 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
 | MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet, Shockwave (10s), Phantom (9s), Magnet (7s); safe start, waves, wall ricochet; Hyper in Chaos and Zen upgraded to six rebounds in v1.4.0, over twice the previous speed and no hit-stop during Hyper. Mobile tap-to-dash and hold-to-move approved by Alfy after actual playtesting. |
 | MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. **Parked** after playtest; public menu and new ranked starts disabled, existing code and scores retained. |
 | MG-005 | Consistent hub/game UI and fonts | Shared flat dark shell and type; responsive visual quality still requires device testing. |
-| MG-006 | Ranked persistence and versioning | One combined public Chaos board across both orientations, current ruleset 5 only. Historical rulesets are preserved in SQLite but no longer exposed in the UI or leaderboard endpoint; Rush course 1 separate and parked. No existing scores deleted. 29 local tests passed for v1.5.1. |
+| MG-006 | Ranked persistence and versioning | One combined public Chaos board across both orientations, current ruleset 5 only. Historical rulesets are preserved in SQLite but no longer exposed in the UI or leaderboard endpoint; Rush course 1 separate and parked. No existing scores deleted. 32 local tests passed for v1.5.2. |
+
+| MG-014 | Share my score | Completed Chaos runs share score and canonical game link through native share, clipboard, or manual copy fallback. Three dedicated tests passed. Reusable promotional cover pending from Alfy. |
 
 ## Open backlog (order matters)
 ### P0 — release readiness
 - [ ] MG-007 — Physical gameplay QA: desktop keyboard/mouse and mobile touch; check controls, difficulty, regular and Hyper rebounds, pickup visibility, hit feedback. Tap-to-dash received positive mobile feedback; Rush is parked for a separate design pass.
 - [ ] MG-008 — Verify actual public paths, TLS, mounted assets, Chaos API responses and parked Rush start rejection; complete a legitimate run and verify the leaderboard; confirm persistent SQLite survives a redeploy. Never remove the volume.
 - [ ] MG-009 — Confirm the hub's game descriptions and modes match the deployed release. Avoid fake score examples, repetitive promotional copy or generic landing page design.
+
+- [ ] MG-015 — Add user-approved 1200 × 630 Decompress cover as Open Graph/link-preview artwork; verify public image response and actual social previews.
 
 ### P1 — player identity and optional progress saving (later)
 - [ ] **MG-010 — Keep my progress:** optional account recovery and cross-device saved scores. Guests can immediately play and rank without signing in, with an existing guest cookie and nickname.
