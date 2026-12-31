@@ -13,15 +13,15 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
 |---|---|---|
 | MG-001 | Public game launcher and independent game routes | Hub code and proxy examples; public deployment reported by owner; verify both public routes and TLS following each configuration change. |
 | MG-002 | Decompress Chaos and Zen | Deterministic client/server scoring, guest nickname, SQLite persistence, replay validation; local automated tests. |
-| MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet; safe start, waves, wall ricochet; Hyper in Chaos and Zen as of v1.3.1. |
-| MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. |
+| MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet; safe start, waves, wall ricochet; Hyper in Chaos and Zen upgraded to six rebounds in v1.4.0, over twice the previous speed and no hit-stop during Hyper. Mobile tap-to-dash and hold-to-move approved by Alfy after actual playtesting. |
+| MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. **Parked** after playtest; public menu and new ranked starts disabled, existing code and scores retained. |
 | MG-005 | Consistent hub/game UI and fonts | Shared flat dark shell and type; responsive visual quality still requires device testing. |
-| MG-006 | Ranked persistence and versioning | Chaos board ruleset 3; ruleset 2 accessible as archive, Rush course 1 separate. No existing scores deleted. 20 local Node regression tests passed at Decompress commit `dd5c16a`. |
+| MG-006 | Ranked persistence and versioning | Chaos board ruleset 4; rulesets 2 and 3 accessible as archives, Rush course 1 separate. No existing scores deleted. 24 local tests passed for v1.4.0. |
 
 ## Open backlog (order matters)
 ### P0 — release readiness
-- [ ] MG-007 — Physical gameplay QA: desktop keyboard/mouse and mobile touch; check controls, difficulty, regular and Hyper rebounds, pickup visibility, hit feedback, Rush hazard clarity and checklist.
-- [ ] MG-008 — Verify actual public paths, TLS, mounted assets, new Rush and Chaos API responses; complete a legitimate run and verify the leaderboard; confirm persistent SQLite survives a redeploy. Never remove the volume.
+- [ ] MG-007 — Physical gameplay QA: desktop keyboard/mouse and mobile touch; check controls, difficulty, regular and Hyper rebounds, pickup visibility, hit feedback. Tap-to-dash received positive mobile feedback; Rush is parked for a separate design pass.
+- [ ] MG-008 — Verify actual public paths, TLS, mounted assets, Chaos API responses and parked Rush start rejection; complete a legitimate run and verify the leaderboard; confirm persistent SQLite survives a redeploy. Never remove the volume.
 - [ ] MG-009 — Confirm the hub's game descriptions and modes match the deployed release. Avoid fake score examples, repetitive promotional copy or generic landing page design.
 
 ### P1 — player identity and optional progress saving (later)
@@ -35,7 +35,7 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
   - **Status: discussed, not implemented.** Do not configure authentication or modify guest play until approved in a future sprint.
 
 ### P2 — future improvement
-- [ ] MG-011 — Additional Rush courses after Course 01 physical playtest; version each course and separate its ranking. Avoid adding content merely to compensate for poor movement or unclear obstacles.
+- [ ] MG-011 — **Rush redesign (parked):** rethink momentum, directional movement, hazards and instant-death frustration before public reactivation. Retain Course 01 implementation and leaderboard. Test preview locally and version any changed course/physics; add further courses only after the first one is fun.
 - [ ] MG-012 — Review mobile accessibility and performance (reduced flashes, screen shake, lightweight rendering), sound responsiveness, and UI consistency.
 - [ ] MG-013 — Introduce more original games only after the existing experience is judged satisfying. Keep shared launcher and authentication separate from each independent game backend.
 
