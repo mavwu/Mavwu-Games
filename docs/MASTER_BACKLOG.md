@@ -13,10 +13,10 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
 |---|---|---|
 | MG-001 | Public game launcher and independent game routes | Hub code and proxy examples; public deployment reported by owner; verify both public routes and TLS following each configuration change. |
 | MG-002 | Decompress Chaos and Zen | Deterministic client/server scoring, guest nickname, SQLite persistence, replay validation; local automated tests. |
-| MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet; safe start, waves, wall ricochet; Hyper in Chaos and Zen upgraded to six rebounds in v1.4.0, over twice the previous speed and no hit-stop during Hyper. Mobile tap-to-dash and hold-to-move approved by Alfy after actual playtesting. |
+| MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet, Shockwave (10s), Phantom (9s), Magnet (7s); safe start, waves, wall ricochet; Hyper in Chaos and Zen upgraded to six rebounds in v1.4.0, over twice the previous speed and no hit-stop during Hyper. Mobile tap-to-dash and hold-to-move approved by Alfy after actual playtesting. |
 | MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. **Parked** after playtest; public menu and new ranked starts disabled, existing code and scores retained. |
 | MG-005 | Consistent hub/game UI and fonts | Shared flat dark shell and type; responsive visual quality still requires device testing. |
-| MG-006 | Ranked persistence and versioning | Chaos board ruleset 4; rulesets 2 and 3 accessible as archives, Rush course 1 separate. No existing scores deleted. 24 local tests passed for v1.4.0. |
+| MG-006 | Ranked persistence and versioning | One combined Chaos board across both orientations per ruleset; current ruleset 5, rulesets 2–4 accessible as archives, Rush course 1 separate. No existing scores deleted. 29 local tests passed for v1.5.0. |
 
 ## Open backlog (order matters)
 ### P0 — release readiness
@@ -32,7 +32,7 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
   - Preserve existing guest scores: require possession of the current guest session plus the verified account to link it. If a verified identity already has scores, design explicit safe merge/claim rules and avoid duplicate or stolen profiles.
   - Restore same nickname and leaderboard identity on new devices after verified login; keep email private. Game stats remain on the VPS, not Firestore by default. Choose a shared identity mapping and a clear deletion/unlink flow; don't collect unnecessary personal data.
   - Acceptance: guest flow unchanged; secure link/restore; same player across browsers and games; cross-account/invalid token/replay/revocation tests; no verified identity leaks; retained scores and no accidental account merging.
-  - **Status: discussed, not implemented.** Do not configure authentication or modify guest play until approved in a future sprint.
+  - **Status: discussed, not implemented.** Alfy prefers to wait until accounts serve real value through unlocks or prize competitions (e.g., K50 airtime); before prizes, establish stronger anti-cheat, verified identities, transparent eligibility and reward rules. No prizes or authentication approved yet.
 
 ### P2 — future improvement
 - [ ] MG-011 — **Rush redesign (parked):** rethink momentum, directional movement, hazards and instant-death frustration before public reactivation. Retain Course 01 implementation and leaderboard. Test preview locally and version any changed course/physics; add further courses only after the first one is fun.
