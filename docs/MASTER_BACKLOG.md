@@ -1,0 +1,43 @@
+# Mavwu Games — Master Backlog (CURRENT)
+Updated: 31 December 2026 (CAT)
+
+## Direction
+One browser-first launcher at **play.mavwu.com**, with independent games and a shared visual identity. Play immediately as guest; no account or download required. The platform is deliberately small; features are added when they make play better.
+- Hub: `mavwu/Mavwu-Games`.
+- First game: `mavwu/Happy-New-Year-Game-Release-Decompress-2027`, mounted at `/decompress`.
+- Preserve each game's independent release and data storage. Do not require Firebase or any third-party login for a game to start.
+- Typography: Bricolage Grotesque headings and Host Grotesk UI, self-hosted. The game arena retains its own visual style.
+
+## Completed implementation — 31 December 2026
+| ID | Work | Evidence / qualification |
+|---|---|---|
+| MG-001 | Public game launcher and independent game routes | Hub code and proxy examples; public deployment reported by owner; verify both public routes and TLS following each configuration change. |
+| MG-002 | Decompress Chaos and Zen | Deterministic client/server scoring, guest nickname, SQLite persistence, replay validation; local automated tests. |
+| MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet; safe start, waves, wall ricochet; Hyper in Chaos and Zen as of v1.3.1. |
+| MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. |
+| MG-005 | Consistent hub/game UI and fonts | Shared flat dark shell and type; responsive visual quality still requires device testing. |
+| MG-006 | Ranked persistence and versioning | Chaos board ruleset 3; ruleset 2 accessible as archive, Rush course 1 separate. No existing scores deleted. 20 local Node regression tests passed at Decompress commit `dd5c16a`. |
+
+## Open backlog (order matters)
+### P0 — release readiness
+- [ ] MG-007 — Physical gameplay QA: desktop keyboard/mouse and mobile touch; check controls, difficulty, regular and Hyper rebounds, pickup visibility, hit feedback, Rush hazard clarity and checklist.
+- [ ] MG-008 — Verify actual public paths, TLS, mounted assets, new Rush and Chaos API responses; complete a legitimate run and verify the leaderboard; confirm persistent SQLite survives a redeploy. Never remove the volume.
+- [ ] MG-009 — Confirm the hub's game descriptions and modes match the deployed release. Avoid fake score examples, repetitive promotional copy or generic landing page design.
+
+### P1 — player identity and optional progress saving (later)
+- [ ] **MG-010 — Keep my progress:** optional account recovery and cross-device saved scores. Guests can immediately play and rank without signing in, with an existing guest cookie and nickname.
+  - Preferred design for consideration: **Firebase Authentication with Google sign-in as the first provider**; alternative: verified email one-time link. No password requirement or manually remembered recovery code.
+  - Build shared Mavwu Games identity, not a mandatory per-game sign-in. Use a separate Firebase project for Mavwu Games if selected.
+  - After a run, offer a small “Keep my progress” action; verify token and project/provider server-side, then associate the verified UID with a stable internal player ID. Never treat email input alone as identity.
+  - Preserve existing guest scores: require possession of the current guest session plus the verified account to link it. If a verified identity already has scores, design explicit safe merge/claim rules and avoid duplicate or stolen profiles.
+  - Restore same nickname and leaderboard identity on new devices after verified login; keep email private. Game stats remain on the VPS, not Firestore by default. Choose a shared identity mapping and a clear deletion/unlink flow; don't collect unnecessary personal data.
+  - Acceptance: guest flow unchanged; secure link/restore; same player across browsers and games; cross-account/invalid token/replay/revocation tests; no verified identity leaks; retained scores and no accidental account merging.
+  - **Status: discussed, not implemented.** Do not configure authentication or modify guest play until approved in a future sprint.
+
+### P2 — future improvement
+- [ ] MG-011 — Additional Rush courses after Course 01 physical playtest; version each course and separate its ranking. Avoid adding content merely to compensate for poor movement or unclear obstacles.
+- [ ] MG-012 — Review mobile accessibility and performance (reduced flashes, screen shake, lightweight rendering), sound responsiveness, and UI consistency.
+- [ ] MG-013 — Introduce more original games only after the existing experience is judged satisfying. Keep shared launcher and authentication separate from each independent game backend.
+
+## Release safety
+No GitHub Actions build or production DB overwrite. Deploy game and hub independently as needed; keep the same public path and named SQLite volume. Any scoring/physics change needs a versioned leaderboard and deterministic replay checks. Automated tests are not a substitute for physical-device playtesting. Update this document when work is implemented, tested, shipped, blocked or deliberately parked.
