@@ -1,5 +1,5 @@
 # Mavwu Games — Master Backlog (CURRENT)
-Updated: 31 December 2026 (CAT)
+Updated: 1 January 2027 (CAT)
 
 ## Direction
 One browser-first launcher at **play.mavwu.com**, with independent games and a shared visual identity. Play immediately as guest; no account or download required. The platform is deliberately small; features are added when they make play better.
@@ -16,9 +16,12 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
 | MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet, Shockwave (10s), Phantom (9s), Magnet (7s); safe start, waves, wall ricochet; Hyper in Chaos and Zen upgraded to six rebounds in v1.4.0, over twice the previous speed and no hit-stop during Hyper. Mobile tap-to-dash and hold-to-move approved by Alfy after actual playtesting. |
 | MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. **Parked** after playtest; public menu and new ranked starts disabled, existing code and scores retained. |
 | MG-005 | Consistent hub/game UI and fonts | Shared flat dark shell and type; responsive visual quality still requires device testing. |
-| MG-006 | Ranked persistence and versioning | One combined public Chaos board across both orientations, current ruleset 5 only. Historical rulesets are preserved in SQLite but no longer exposed in the UI or leaderboard endpoint; Rush course 1 separate and parked. No existing scores deleted. 32 local tests passed for v1.5.3. |
+| MG-006 | Ranked persistence and versioning | One combined public Chaos board across both orientations, current ruleset 5 only. Historical rulesets are preserved in SQLite but no longer exposed in the UI or leaderboard endpoint; Rush course 1 separate and parked. No existing scores deleted. 34 local tests passed for v1.5.4. |
 
 | MG-014 | Share my score | Completed Chaos runs share score and canonical game link through native share, clipboard, or manual copy fallback. Three dedicated tests passed. Approved share artwork integrated in v1.5.3. |
+
+## Completed implementation — 1 January 2027
+- [x] MG-016 — Fullscreen toggle with custom Mavwu SVG icon, compact expanded fallback, safe-area-aware layout, and standalone Home Screen manifest/icon. Existing run and scores remain intact; two fullscreen interaction tests and mounted manifest tests passed. Actual device fullscreen and standalone guest storage behavior still require playtesting.
 
 ## Open backlog (order matters)
 ### P0 — release readiness
