@@ -1,0 +1,1 @@
+{"name":"mavwu-games","version":"1.0.0","private":true,"scripts":{"dev":"node dev.cjs","test":"node --test tests/*.test.cjs"},"engines":{"node":">=22.13.0"}}
