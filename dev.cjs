@@ -2,7 +2,7 @@
 // Local static preview; optional same-origin proxy to the independently running game.
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),{parseArgs}=require('node:util');
 const {values:args}=parseArgs({options:{port:{type:'string'},host:{type:'string'},strictPort:{type:'boolean'}}});
-const assets={'/':'index.html','/index.html':'index.html','/style.css':'style.css','/art.js':'art.js','/fonts/suse-latin.woff2':'fonts/suse-latin.woff2','/fonts/OFL.txt':'fonts/OFL.txt'},mimes={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.woff2':'font/woff2','.txt':'text/plain; charset=utf-8'};
+const assets={'/':'index.html','/index.html':'index.html','/style.css':'style.css','/art.js':'art.js','/fonts/host.woff2':'fonts/host.woff2','/fonts/bricolage.woff2':'fonts/bricolage.woff2','/fonts/host-OFL.txt':'fonts/host-OFL.txt','/fonts/bricolage-OFL.txt':'fonts/bricolage-OFL.txt'},mimes={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.woff2':'font/woff2','.txt':'text/plain; charset=utf-8'};
 const upstream=process.env.GAME_UPSTREAM?new URL(process.env.GAME_UPSTREAM):null;
 let gameChild=null;
 if(process.env.GAME_ENTRY){

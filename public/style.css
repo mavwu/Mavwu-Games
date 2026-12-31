@@ -1,5 +1,6 @@
-@font-face{font-family:'SUSE';font-style:normal;font-weight:100 900;font-display:swap;src:url('/fonts/suse-latin.woff2') format('woff2')}
-:root{color-scheme:dark;--bg:#121313;--panel:#1b1d1d;--line:#343636;--text:#f2f3ed;--muted:#a9aeaa;--accent:#d9f731;font-family:"SUSE",Arial,Helvetica,sans-serif}
+@font-face{font-family:"Host Grotesk";font-style:normal;font-weight:300 800;font-display:swap;src:url("fonts/host.woff2") format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/bricolage.woff2") format("woff2")}
+:root{color-scheme:dark;--bg:#121313;--panel:#1b1d1d;--line:#343636;--text:#f2f3ed;--muted:#a9aeaa;--accent:#d9f731;font-family:"Host Grotesk",Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;min-height:100svh;background:var(--bg);color:var(--text);display:flex;flex-direction:column}
@@ -40,3 +41,5 @@ footer a:hover{text-decoration:underline}
 @media(max-width:800px){.site-header,main,footer{width:calc(100% - 40px)}main{padding-top:33px}.game{grid-template-columns:1fr}.art{aspect-ratio:16/9;min-height:0;height:auto}.cover-link{min-height:0}#cover{height:100%;min-height:0}.game-info{padding:25px 23px}.game-info h2{font-size:40px}.description{margin:12px 0 17px}.modes{margin-bottom:19px}}
 @media(max-width:480px){.site-header,main,footer{width:calc(100% - 32px)}.site-header{height:62px}.nav-link{padding:18px 0}.brand{font-size:18px;gap:8px}.brand-mark{width:29px;height:29px;font-size:19px}.shelf-header{margin-bottom:16px}.game-info{padding:21px 17px}.game-info h2{font-size:35px}.modes>div{grid-template-columns:58px 1fr}.description{font-size:14px}.game-meta{font-size:10px}.cover-caption{left:10px;bottom:10px}.platforms{font-size:10px}.art{aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.play-button{transition:none}}
+
+.brand,.brand-mark,.shelf-header h1,.game-info h2,.cover-caption{font-family:'Bricolage Grotesque','Host Grotesk',sans-serif;font-weight:800}
