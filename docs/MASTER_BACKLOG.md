@@ -16,7 +16,7 @@ One browser-first launcher at **play.mavwu.com**, with independent games and a s
 | MG-003 | Power-ups and more approachable opening | Shield, Repair, Overdrive, Nova, Hyper Ricochet, Shockwave (10s), Phantom (9s), Magnet (7s); safe start, waves, wall ricochet; Hyper in Chaos and Zen upgraded to six rebounds in v1.4.0, over twice the previous speed and no hit-stop during Hyper. Mobile tap-to-dash and hold-to-move approved by Alfy after actual playtesting. |
 | MG-004 | Rush obstacle-course time trial | Eight sectors, spikes, gears, destructible blocks, Hyper pickup, optional checkpoint practice; one-life ranked completion-time board. Dedicated course version and server replay. **Parked** after playtest; public menu and new ranked starts disabled, existing code and scores retained. |
 | MG-005 | Consistent hub/game UI and fonts | Shared flat dark shell and type; responsive visual quality still requires device testing. |
-| MG-006 | Ranked persistence and versioning | One combined Chaos board across both orientations per ruleset; current ruleset 5, rulesets 2–4 accessible as archives, Rush course 1 separate. No existing scores deleted. 29 local tests passed for v1.5.0. |
+| MG-006 | Ranked persistence and versioning | One combined public Chaos board across both orientations, current ruleset 5 only. Historical rulesets are preserved in SQLite but no longer exposed in the UI or leaderboard endpoint; Rush course 1 separate and parked. No existing scores deleted. 29 local tests passed for v1.5.1. |
 
 ## Open backlog (order matters)
 ### P0 — release readiness
